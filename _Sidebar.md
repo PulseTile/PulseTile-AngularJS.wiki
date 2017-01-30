@@ -8,4 +8,4 @@
 **Plugins development**
 
 
-**API endpoints**
+**API endpoints - JSON data**
