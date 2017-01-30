@@ -1,4 +1,4 @@
-RippleOSI (with PulseTile as a front-end tool) is an Integrated Digital Care Record (IDCR) platform that is being built using open source technologies. It aggregates patient information from multiple sources and correlates it into one data source, making it simpler and more intuitive to view and amend vital data.
+RippleOSI (with PulseTile as a front-end stack and Qewd as a back-end stack) is an Integrated Digital Care Record (IDCR) platform that is being built using open source technologies. It aggregates patient information from multiple sources and correlates it into one data source, making it simpler and more intuitive to view and amend vital data.
 
 Its purpose is to provide health care practitioners with better tools and easily accessible information regarding their patients, whilst leveraging the power and benefits of an open source community in order to achieve this.
 
