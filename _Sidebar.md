@@ -1,0 +1,1 @@
+Initial QA Sessions between Ripple and SliceArt 
