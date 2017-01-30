@@ -6,8 +6,8 @@
 [Core UI](https://github.com/PulseTile/PulseTile/wiki/Core-UI-Project)  
 
 **Plugins development**
-[Guide to plugins]()
-[Initial plugin development brief](https://github.com/PulseTile/PulseTile/wiki/Plugin-development-brief)
+[Guide to plugins]()  
+[Initial plugin development brief](https://github.com/PulseTile/PulseTile/wiki/Plugin-development-brief)  
 
 **API endpoints - JSON data**
 [JSON for Allergies module](https://github.com/PulseTile/PulseTile/wiki/JSON-Array---Allergies-data)  
