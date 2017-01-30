@@ -1,4 +1,4 @@
-# Plugin's development:
+#### Plugin's development:
 * To get started, copy the core project (https://github.com/RippleOSI/PulseTile) for creating your functionality environment.
     ### We will use next 10 files in our plugin, below explanations of that files:
     #### example-list.component.js (Link to test file: [clinicalnotes-list.component.js](https://github.com/RippleOSI/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-actions.js))
