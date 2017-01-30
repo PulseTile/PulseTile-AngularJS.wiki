@@ -8,7 +8,7 @@
 [Guide to plugins]()  
 [Initial plugin development brief](https://github.com/PulseTile/PulseTile/wiki/Plugin-development-brief)  
 
-**API endpoints - JSON data**
+**API endpoints - JSON data**  
 [JSON for Allergies module](https://github.com/PulseTile/PulseTile/wiki/JSON-Array---Allergies-data)  
 [JSON for Contacts module](https://github.com/PulseTile/PulseTile/wiki/JSON-Array---Contacts-information)  
 [JSON for MDT module](https://github.com/PulseTile/PulseTile/wiki/JSON-Array---MDT)  
