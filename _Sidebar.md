@@ -6,3 +6,6 @@
 [Core UI](https://github.com/PulseTile/PulseTile/wiki/Core-UI-Project)  
 
 **Plugins development**
+
+
+**API endpoints**
