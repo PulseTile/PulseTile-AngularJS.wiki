@@ -1,7 +1,7 @@
 #### Plugin's development:
-* To get started, copy the core project (https://github.com/RippleOSI/PulseTile) for creating your functionality environment.
+* To get started, copy the core project (https://github.com/PulseTile/PulseTile) for creating your functionality environment.
     ### We will use next 10 files in our plugin, below explanations of that files:
-    #### example-list.component.js (Link to test file: [clinicalnotes-list.component.js](https://github.com/RippleOSI/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-actions.js))
+    #### example-list.component.js (Link to test file: [clinicalnotes-list.component.js](https://github.com/PulseTile/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-actions.js))
 *It's a list.component functionality file (angular 1.5 component)*
     
     ```
@@ -45,7 +45,7 @@
     //injected services end here
     ```
 
-    #### example-list.html (Link to test file: [clinicalnotes-list.html](https://github.com/RippleOSI/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-list.html))
+    #### example-list.html (Link to test file: [clinicalnotes-list.html](https://github.com/PulseTile/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-list.html))
     *It is a HTML template file for the list.component - basically, an HTML template for the page. Pretty self-explanatory if you are familiar with HTML*
 
     #### example-detail.component.js
@@ -90,7 +90,7 @@
     #### example-modal.html
     *It is HTML Template file for the modal window (it should be added in the plugin, if a modal window is necessary)*
 
-    #### index.route.js (Link to the file: [index.route.js](https://github.com/RippleOSI/PulseTile/blob/develop/src/app/index.route.js))
+    #### index.route.js (Link to the file: [index.route.js](https://github.com/PulseTile/PulseTile/blob/develop/src/app/index.route.js))
     *File with routes for core application*
 
 
@@ -118,7 +118,7 @@
     })
     ```
 
-    #### example-actions.js (Link to file: [clinicalnotes-actions.js](https://github.com/RippleOSI/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-actions.js))
+    #### example-actions.js (Link to file: [clinicalnotes-actions.js](https://github.com/PulseTile/PulseTile/blob/develop/src/app/rippleui/pages/clinical-notes/clinicalnotes-actions.js))
 *This file contains actions functions for redux architecture*
 
     ```
