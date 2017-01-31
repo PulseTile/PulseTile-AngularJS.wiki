@@ -1,12 +1,12 @@
-**QA Sessions:**   
+**Background / Decision-making process:**   
 [Initial Q:A Session](https://github.com/PulseTile/PulseTile/wiki/Initial-QA)  
-[Technologies stack](https://github.com/PulseTile/PulseTile/wiki/Technologies)  
-[Plugins](https://github.com/PulseTile/PulseTile/wiki/Plugins)  
-[Core UI](https://github.com/PulseTile/PulseTile/wiki/Core-UI-Project)  
+[Let's discuss technologies to use?](https://github.com/PulseTile/PulseTile/wiki/Technologies)  
+[Let's talk through plugins / modularity! ](https://github.com/PulseTile/PulseTile/wiki/Plugins)  
+[Take a look at the Core of UI](https://github.com/PulseTile/PulseTile/wiki/Core-UI-Project)  
 
 **Plugins development**  
-[Guide to plugins]()  
-[Initial plugin development brief](https://github.com/PulseTile/PulseTile/wiki/Plugin-development-brief)  
+[Guide to plugins development process]()  
+[Plugin development: file structure](https://github.com/PulseTile/PulseTile/wiki/Plugin-development-brief)  
 
 **API endpoints - JSON data**  
 [JSON for Allergies module](https://github.com/PulseTile/PulseTile/wiki/JSON-Array---Allergies-data)  
